@@ -1,0 +1,66 @@
+/* Navegação editorial; as imagens são de inspiração, não fotografias de produto. */
+.sheet[data-active-view="home"]{width:min(880px,76vw);border-top-left-radius:25px;border-bottom-left-radius:25px}
+.sheet-view[data-panel="home"]{height:auto}
+.sheet .menu-salon{min-height:100%;padding:clamp(22px,4vw,47px);color:#fff2e7;background:radial-gradient(ellipse at 98% 0%,#69364b 0%,transparent 55%),#311b29}
+.salon-intro{margin:0 0 25px;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:18px}
+.salon-intro .salon-kicker{grid-column:1/-1}
+.salon-kicker{color:#f4cba3;font:700 .62rem/1.35 var(--sans);text-transform:uppercase;letter-spacing:.15em}
+.sheet .salon-intro h2:not(#sheet-title){font-size:clamp(3.2rem,6.6vw,6.05rem);line-height:.96;color:#fff4ea;margin:7px 0 0}
+.salon-intro h2 em{color:#f2b1c6}
+.salon-intro>p:last-child{font-size:.875rem;line-height:1.35;color:#f1d5db;margin-bottom:3px}
+.salon-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.salon-grid button{position:relative;display:grid;text-align:left;overflow:hidden;border:1px solid #d6a89088;color:#fff4ea;isolation:isolate;align-items:end}
+.salon-card{min-height:155px;border-radius:4px 28px 4px 4px;background:#693247;padding:16px 51px 15px 15px}
+.salon-card::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#24101feF 1%,#2712218f 45%,transparent 90%)}
+.salon-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:scale .55s cubic-bezier(.18,.7,.25,1),filter .3s}
+.salon-natal{grid-column:1/-1;min-height:clamp(192px,24vw,280px);border-radius:4px 52px 4px 4px;padding:24px 67px 23px 24px}
+.salon-natal img{object-position:center 55%}
+.salon-natal::after{background:linear-gradient(90deg,#24101ff2 0%,#27122185 55%,transparent 95%),linear-gradient(0deg,#24101fb0,transparent 55%)}
+.salon-copy{display:grid;gap:4px}
+.salon-copy strong{font:500 clamp(1.48rem,3.55vw,2.7rem)/.98 var(--serif);letter-spacing:-.03em}
+.salon-natal .salon-copy strong{font-size:clamp(2.4rem,5.75vw,4.7rem);line-height:.95;max-width:14ch}
+.salon-copy small{color:#f4dbdf;font-size:.81rem;margin-top:3px}
+.salon-arrow{position:absolute;display:grid;place-items:center;right:13px;bottom:13px;width:33px;aspect-ratio:1;border:1px solid #f4cba3a0;border-radius:50%;font:400 1rem var(--sans);background:#30172a90;color:#fff2e5;transition:background .22s,color .22s,transform .28s}
+.salon-revista{grid-column:1/-1;grid-template-columns:65px 1fr;align-items:center!important;gap:15px;min-height:102px;padding:11px 54px 11px 12px;border-radius:4px 27px 4px 4px;background:linear-gradient(100deg,#754058,#502840)}
+.salon-revista img{width:53px;height:76px;object-fit:cover;border:1px solid #d2a689;transform:rotate(-5deg);box-shadow:4px 5px 13px #200d19a1;transition:transform .35s}
+.salon-links{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;gap:0 13px}
+.salon-links button{display:flex;align-items:center;justify-content:space-between;gap:5px;text-align:left;min-height:44px;background:transparent;color:#ffe7e6;border:0;border-bottom:1px solid #b87e9070;padding:4px 0;font-size:.79rem}
+.salon-links button span{font-size:1.17rem;color:#f4cba3}
+.salon-grid button:focus-visible,.salon-links button:focus-visible{outline:2px solid #ffdcad;outline-offset:3px}
+.salon-grid button:focus-visible .salon-arrow{background:#ffdfb4;color:#442238}
+@media(hover:hover){.salon-card:hover img{scale:1.06;filter:saturate(1.14)}.salon-grid button:hover .salon-arrow{background:#ffdfb4;color:#442238;transform:translate(2px,-2px)}.salon-revista:hover img{transform:rotate(0)}.salon-links button:hover{text-decoration:underline;text-underline-offset:4px}}
+.sheet .course-links:not([hidden]){display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:9px;margin:12px 0 21px}
+.sheet .course-link{isolation:isolate;position:relative;overflow:hidden;display:grid;align-content:end;gap:3px;padding:10px;min-height:103px;text-align:left;color:#fff5ee;border:1px solid #bf8d78;border-radius:3px 22px 3px 3px;background:#633346 center 53%/cover}
+.sheet .course-link::before{content:'';z-index:-1;position:absolute;inset:0;background:linear-gradient(0deg,#28101ff7,#31162ab3 54%,#321a2450)}
+.sheet .course-link[data-course="entradas"]{background-image:url('assets/atelier-anual.webp')}
+.sheet .course-link[data-course="pratos"]{background-image:url('assets/anual.jpg')}
+.sheet .course-link[data-course="sobremesas"]{background-image:url('assets/cena.webp')}
+.course-link-name{font:500 clamp(1rem,2.7vw,1.58rem)/1.05 var(--serif);letter-spacing:-.01em}
+.course-link-count{font-size:.7rem;font-weight:600;color:#f8d7b9}
+.sheet .course-link:hover,.sheet .course-link:focus-visible{border-color:#713754;outline:2px solid #ac7192;outline-offset:2px}
+.sheet .product:has(.add:hover),.sheet .product:focus-within{background:#f8dfe362}
+@media(max-width:600px){
+ .sheet[data-active-view="home"]{width:100%;border-radius:26px 26px 0 0;height:min(91dvh,800px)}
+ .sheet .menu-salon{padding:16px 13px 20px}
+ .salon-intro{grid-template-columns:1fr;margin-bottom:13px}
+ .sheet .salon-intro h2:not(#sheet-title){font-size:clamp(2.6rem,11.1vw,3.9rem);margin-block:4px 2px}
+ .salon-intro>p:last-child{font-size:.79rem}
+ .salon-grid{gap:7px}
+ .salon-card{min-height:113px;padding:10px 29px 10px 9px;border-top-right-radius:18px}
+ .salon-copy strong{font-size:clamp(1.18rem,5.3vw,1.68rem)}
+ .salon-kicker{font-size:.56rem;letter-spacing:.09em}
+ .salon-natal{min-height:156px;padding:15px 48px 14px 13px;border-top-right-radius:32px}
+ .salon-natal .salon-copy strong{font-size:clamp(1.9rem,8vw,3.1rem)}
+ .salon-arrow{width:25px;right:6px;bottom:7px;font-size:.8rem}
+ .salon-revista{min-height:81px;grid-template-columns:45px 1fr;gap:10px;padding:7px 39px 7px 12px}
+ .salon-revista img{width:42px;height:60px}
+ .salon-revista small{font-size:.75rem}
+ .salon-links{grid-template-columns:1fr 1fr;margin-top:7px}
+ .sheet .course-links:not([hidden]){gap:5px}
+ .sheet .course-link{min-height:84px;padding:7px 6px;border-top-right-radius:14px}
+ .course-link-count{font-size:.64rem}
+}
+@media(prefers-reduced-motion:reduce){.salon-grid img,.salon-arrow{transition:none}}
+.salon-arrow{font-size:0}
+.salon-arrow::before{content:'';position:absolute;top:50%;left:50%;width:11px;border-top:1px solid currentColor;transform:translate(-50%,-50%) rotate(-45deg)}
+.salon-arrow::after{content:'';position:absolute;top:calc(50% - 4px);left:calc(50% - 2px);width:5px;height:5px;border-top:1px solid currentColor;border-right:1px solid currentColor}
