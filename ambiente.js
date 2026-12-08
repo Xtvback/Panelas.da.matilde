@@ -46,5 +46,5 @@
   track.addEventListener('pause', paint);
   track.addEventListener('error', () => { failed = true; paint(); });
   paint();
-  start();
+  window.addEventListener("load", () => setTimeout(start, 500), {once:true});
 })();
